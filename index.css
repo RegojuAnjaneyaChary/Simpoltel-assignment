@@ -1,0 +1,349 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: linear-gradient(90deg, #ffe29f, #ffa99f, #ff719a, #ff9ac9);
+}
+
+* {
+  font-family: sans-serif;
+}
+
+.mainparent {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  width: 100%;
+}
+
+
+#navlinks {
+  background-color: orange;
+  height: 4rem;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 8rem;
+  font-size: larger;
+  align-items: center;
+}
+
+#navlinks>span>img {
+  height: 3rem;
+  width: 3rem;
+}
+
+#navlinks>a {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#parent {
+  display: flex;
+  flex-direction: row;
+  width: 100vw;
+  height: 100px;
+  height: 90vh;
+}
+
+#parent {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.lorem {
+  width: 50%;
+  background-color: blanchedalmond;
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+.lorem>p {
+  font-size: 20px;
+}
+
+.sidebar {
+  width: 50%;
+}
+
+
+.sidebar>img {
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+.lorem>span {
+  height: 3rem;
+  width: 10rem;
+  background-color: orange;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+
+#parent1 {
+  display: flex;
+  width: 100%;
+  background-color: blanchedalmond;
+
+}
+
+.sidebar1 {
+  height: 90vh;
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.sidebar2 {
+  height: 90vh;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rachel {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.rachel>img {
+  height: 13rem;
+  width: 16rem;
+}
+
+.mister {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+}
+
+.mister>img {
+  height: 27rem;
+  width: 16rem;
+}
+
+#para {
+  height: 13rem;
+  width: 30rem;
+  background-color: lightsalmon;
+  display: block;
+  margin: 10px;
+  align-items: center;
+  padding: 2rem;
+}
+
+#click {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  font-size: 1.5rem;
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+  #navlinks {
+    justify-content: end;
+  }
+  #navlinks > a {
+    display: none;
+  }
+  #parent {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .lorem {
+    width: 100%;
+    padding: 10px;
+  }
+  .sidebar {
+    width: 100%;
+  }
+  #parent1{
+    flex-direction: column;
+    height: 120vh;
+    gap: 1rem;
+  }
+  .sidebar1 {
+    width: 50%;
+    padding: 10px;
+  }
+  .sidebar2 {
+    width: 70%;
+  }
+  #para {
+    width: 100%;
+  }
+}
+
+
+
+/* @media(max-width:768px){
+  .mainparent{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    
+
+  }
+  body{
+    overflow-x: hidden;
+
+  }
+  nav{
+    width: 100%;
+    height: 10px;
+  }
+  #navlinks {
+    justify-content: space-between;
+    padding: 0 1rem;
+  }
+
+  #navlinks a {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block; 
+  }
+
+  nav>span>img{
+    height: 2px;
+    width: 2px;
+  }
+
+.mainparent>#parent{
+  width: 100%;
+}
+
+#parent{
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  background-color: green;
+  padding: 10px;
+}
+
+#parent>.lorem{
+  width:100%;
+}
+.lorem{
+  max-width: 100%;
+  height: 90vh;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  object-fit: cover;
+  padding: auto;
+  
+}
+.lorem>p{
+  font-size: 1rem;
+  line-height: 1.5;
+}
+#parent>.sidebar {
+  background-color: red;
+  width: 100%;
+
+  
+}
+
+.sidebar >img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+} */
+
+/* second div */
+
+/* #parent1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 250vh;
+  width: 100%;
+  margin-top: 3rem;
+  
+
+}
+.sidebar1{
+  display: flex;
+  flex-direction: column;
+  background-color: aqua;
+  width: 100%;
+  height: 200vh;
+}
+#parent1>.sidebar1 >.rachel>img{
+  width: 100%;
+  height: 20rem;
+}
+.mister>img{
+  width: 100%;
+   height: 30rem;
+
+}
+.sidebar2{
+
+  display: flex;
+  position: relative;
+right: 100px;
+margin-bottom: 10px;
+align-items: flex-start;
+}
+
+
+
+.sidebar2>#para {
+    
+    height: auto;
+    width: 80vw;
+    margin-top: 50px;
+
+
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+ */
